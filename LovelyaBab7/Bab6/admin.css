@@ -1,0 +1,21 @@
+/* admin.css - tambahan khusus halaman admin (memakai gaya dari style.css) */
+.admin-tag { font-size: 8px; background: #1f3a93; color: #fff; padding: 1px 5px; border-radius: 8px; vertical-align: middle; margin-left: 4px; }
+.admin-sub { font-size: 10px; color: #555; margin-bottom: 10px; }
+.admin-muted { font-size: 9px; color: #777; }
+.admin-gap { margin-top: 16px; }
+.admin-alert { font-size: 10px; background: #d9f2e1; color: #1b7a3a; padding: 6px 8px; border-radius: 3px; margin-bottom: 10px; }
+.admin-filter { font-family: inherit; font-size: 10px; padding: 6px 8px; border: 1px solid #bbb; border-radius: 3px; background: #fff; }
+
+.stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 16px; }
+.stat-card { display: flex; flex-direction: column; gap: 4px; background: #fff; border: 1px solid #ddd; border-left: 4px solid #1f3a93; border-radius: 6px; padding: 10px; }
+.stat-label { font-size: 9px; color: #555; font-weight: 700; }
+.stat-num { font-size: 18px; font-weight: 700; color: #1f3a93; }
+.stat-small { font-size: 12px; }
+
+.table-actions select { font-family: inherit; font-size: 9px; padding: 3px 4px; border: 1px solid #bbb; border-radius: 3px; }
+
+@media (min-width: 768px) {
+  .stat-grid { grid-template-columns: repeat(4, 1fr); }
+  .stat-num { font-size: 22px; }
+  .stat-small { font-size: 15px; }
+}

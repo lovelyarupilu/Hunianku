@@ -1,0 +1,5 @@
+[
+  { "nama": "Villa Puncak Asri", "kota": "Bogor", "tipe": "Villa", "harga": 750000000, "perumahan": "Cluster B", "gambar": "images/villa-premium.jpg" },
+  { "nama": "Apartemen Sudirman", "kota": "Jakarta", "tipe": "Apartemen", "harga": 450000000, "perumahan": "Cluster A", "gambar": "images/apartemen-premium.jpg" },
+  { "nama": "Rumah Tropis Malang", "kota": "Malang", "tipe": "Rumah", "harga": 1200000000, "perumahan": "Cluster A", "gambar": "images/rumah-premium.jpg" }
+]
